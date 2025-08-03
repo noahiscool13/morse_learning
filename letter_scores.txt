@@ -1,0 +1,29 @@
+a, Word count: 1
+ad, Word count: 3
+nos, Word count: 6
+aest, Word count: 13
+aelst, Word count: 26
+aehrst, Word count: 41
+aehlrst, Word count: 58
+aehoprst, Word count: 83
+acehlorst, Word count: 116
+acehlnorst, Word count: 156
+acehilnorst, Word count: 210
+acehilnoprst, Word count: 276
+acdehilnoprst, Word count: 348
+acdehilmnoprst, Word count: 414
+acdeghilnoprstu, Word count: 491
+acdeghilmnoprstu, Word count: 579
+acdeghilmnoprstuw, Word count: 655
+acdefghilmnoprstuw, Word count: 730
+acdefghilmnoprstuwy, Word count: 793
+abcdefghilmnoprstuwy, Word count: 863
+abcdefghilmnoprstuvwy, Word count: 915
+abcdefghiklmnoprstuvwy, Word count: 965
+abcdefghiklmnoprstuvwxy, Word count: 979
+abcdefghiklmnopqrstuvwxy, Word count: 990
+abcdefghijklmnopqrstuvwxy, Word count: 998
+abcdefghijklmnopqrstuvwxyz, Word count: 999
+
+
+aestlhrocnipdmguwfybvkxqjz
